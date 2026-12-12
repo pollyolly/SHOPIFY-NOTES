@@ -22,6 +22,7 @@ When Checkout there is Bank Card Window (3 - 7 Days or 30 Days).
 Where Payment Processor Holding the FUNDS that is waiting to be accepted to your Payment Processor Account.
 This is when you can now Widthraw the FUNDS to your Bank Account.
 ```
+Store When Accepting Payment
 ```
 1. In your store you can automatically accept the Payment / FUNDS in the Card (w/o waiting Window).
 2. In your store you can wait until the Product is Fulfilled before accepting Payment / FUNDS.
