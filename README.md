@@ -28,6 +28,11 @@ Store When Accepting Payment
 2. In your store you can wait until the Product is Fulfilled before accepting Payment / FUNDS.
 3. In your store you can manually accept Payment / FUNDS.
 ```
+```
+Beware on just accepting Payments, some Payments are Fraudulent that:
+- They want to purchase the Item then when they Received it they will issue a Refund
+- Fraudsters target small amount Items (Wrongly Priced Items)
+```
 ### Transfer Ownership
 ```
 Transferring ownership will transfer also the whole database to the new owner.
