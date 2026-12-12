@@ -1,4 +1,32 @@
 # SHOPIFY-NOTES
+### Important in Shopify
+Register to supported Payment Processor in your Country that support Shopify Payout
+```
+- This is where your Profit in Shopify will received.
+- This requires Business Registration w/o this your store will get closed.
+```
+As much as possible the supported Payment Processor support Banking in your Country
+```
+This is to fix Received Payment issues, Customer Refund issue and Fraudulent issues
+```
+Banks or Payment Processor handle Payment Transaction
+```
+- If customer report a Credit/Debit Card refund, Banks decide if it should be refunded or not.
+- As a Store Owner you can request Dispute if it should be refunded or not. You should provide evidence (Delivery, Tracking, Chat, Payment).
+- Usually Banks favor in Customer side so
+some Store Owner they Widthraw the Payout as early as possible to prevent deduction.
+```
+Payment Processor Card Bank Payment Window
+```
+When Checkout there is Bank Card Window (3 - 7 Days or 30 Days).
+Where Payment Processor Holding the FUNDS that is waiting to be accepted to your Payment Processor Account.
+This is when you can now Widthraw the FUNDS to your Bank Account.
+```
+```
+1. In your store you can automatically accept the Payment / FUNDS in the Card (w/o waiting Window).
+2. In your store you can wait until the Product is Fulfilled before accepting Payment / FUNDS.
+3. In your store you can manually accept Payment / FUNDS.
+```
 ### Transfer Ownership
 ```
 Transferring ownership will transfer also the whole database to the new owner.
