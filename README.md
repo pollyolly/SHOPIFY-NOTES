@@ -12,9 +12,10 @@ This is to fix Received Payment issues, Customer Refund issue and Fraudulent iss
 Banks or Payment Processor handle Payment Transaction
 ```
 - If customer report a Credit/Debit Card refund, Banks decide if it should be refunded or not.
-- As a Store Owner you can request Dispute if it should be refunded or not. You should provide evidence (Delivery, Tracking, Chat, Payment).
-- Usually Banks favor in Customer side so
-some Store Owner they Widthraw the Payout as early as possible to prevent deduction.
+- As a Store Owner you can request Dispute if it should be refunded or not.
+You should provide evidence (Delivery, Tracking, Chat, Payment).
+- Usually Banks favor in Customer side so some Store Owner they
+Widthraw the Payout as early as possible to prevent deduction.
 ```
 Payment Processor Card Bank Payment Window
 ```
