@@ -34,6 +34,13 @@ Beware on just accepting Payments, some Payments are Fraudulent that:
 - They want to purchase the Item then when they Received it they will issue a Refund
 - Fraudsters target small amount Items (Wrongly Priced Items)
 ```
+Currency
+```
+- Same with your Payment Processor
+- Same with your Bank
+- Same with your Store main Currency
+- Same with your Country Currency
+```
 ### Transfer Ownership
 ```
 Transferring ownership will transfer also the whole database to the new owner.
