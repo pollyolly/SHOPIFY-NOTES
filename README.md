@@ -41,6 +41,12 @@ Currency
 - Same with your Store main Currency
 - Same with your Country Currency
 ```
+When Payment Mode is on Test
+```
+- It will accept orders and proceed to fulfillment
+- Beware: If integrated to Fulfillment Platform, it will accept order and proceed if you accept it in Fulfillment Platform.
+- Beware: You should only use Test Payment Mode in testing phase not production. It can be source of hacking.
+```
 ### Transfer Ownership
 ```
 Transferring ownership will transfer also the whole database to the new owner.
