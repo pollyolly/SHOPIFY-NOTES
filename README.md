@@ -48,8 +48,8 @@ Currency
 When Payment Mode is on Test
 ```
 - It will accept orders and proceed to fulfillment
-- Beware: If integrated to Fulfillment Platform, it will accept order and proceed if you accept it in Fulfillment Platform.
-- Beware: You should only use Test Payment Mode in testing phase not production. It can be source of hacking.
+- Careful: If integrated to Fulfillment Platform, it will accept order and proceed if you accept it in Fulfillment Platform.
+- Careful: You should only use Test Payment Mode in testing phase not production. It can be source of hacking.
 ```
 ### Transfer Ownership
 ```
