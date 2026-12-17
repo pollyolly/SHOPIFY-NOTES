@@ -1,5 +1,10 @@
 # SHOPIFY-NOTES
 ### Important in Shopify
+Register Business
+```
+- When Registering this includes your Payment Processor (They have same requirements)
+- If you want Global Accepted Currency, you need USD as main currency and LLC for virtual company in other Country.
+```
 Register to supported Payment Processor in your Country that support Shopify Payout
 ```
 - This is where your Profit in Shopify will received.
@@ -17,11 +22,14 @@ You should provide evidence (Delivery, Tracking, Chat, Payment).
 - Usually Banks favor in Customer side so some Store Owner they
 Widthraw the Payout as early as possible to prevent deduction.
 ```
-Payment Processor Card Bank Payment Window
+Payments
 ```
-When Checkout there is Bank Card Window (3 - 7 Days or 30 Days).
-Where Payment Processor Holding the FUNDS that is waiting to be accepted to your Payment Processor Account.
-This is when you can now Widthraw the FUNDS to your Bank Account.
+- Payment Providers: Providers that enable you to accept payment methods at a rate set by the third-party.
+  - This where Credit Cards input in your Shopify Checkout (Takenote: Basic shopify doesn't have access to checkout.liquid file. Its not your responsiblity.)
+- More ways to pay: Offer methods processed offsite or through custom checkout integrations
+  - External Credit Card input 
+- Manual payment methods: Accept payments outside your online store, like bank deposits or cash on delivery
+  - Banks Cheque and Cash On Delivery
 ```
 Store: Payment Capture
 ```
