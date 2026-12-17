@@ -23,11 +23,15 @@ When Checkout there is Bank Card Window (3 - 7 Days or 30 Days).
 Where Payment Processor Holding the FUNDS that is waiting to be accepted to your Payment Processor Account.
 This is when you can now Widthraw the FUNDS to your Bank Account.
 ```
-Store When Accepting Payment
+Store: Payment Capture
 ```
-1. In your store you can automatically accept the Payment / FUNDS in the Card (w/o waiting Window).
-2. In your store you can wait until the Product is Fulfilled before accepting Payment / FUNDS.
-3. In your store you can manually accept Payment / FUNDS.
+1. Capture payment when an order is placed
+2. Authorize payment at checkout and capture once the entire order is fulfilled
+3. Authorize payment at checkout and capture manually
+Note: Credit/Debit Cards Windows
+- The Credit/Debit Cards have called Windows (3 - 7 days or more) before accepting payments.
+- The the Funds are Held but not yet transferred to your account
+- This is also the way to validate if there is existing Funds to the card holder
 ```
 ```
 Beware on just accepting Payments, some Payments are Fraudulent that:
